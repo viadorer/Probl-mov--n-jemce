@@ -259,7 +259,7 @@ je pravděpodobně na webu skrytý.
 ### A13. PATIČKA
 
 - **[A13.1]** *text:* Problémový nájemník
-- **[A13.2]** *odstavec:* Vedení případů problémových nájemníků od výzvy po předání klíčů. Právní úkony zajišťuje advokátka Zuzana Schneider Valentová.
+- **[A13.2]** *odstavec:* Vedení případů problémových nájemníků od výzvy po předání klíčů. Právní úkony zajišťuje spolupracující advokátka.
 - **[A13.3]** *text:* Kontakt
 - **[A13.4]** *odrážka:* +420 603 834 921
 - **[A13.5]** *odrážka:* info@ptf.cz
@@ -378,7 +378,7 @@ je pravděpodobně na webu skrytý.
 - **[B2.85]** *tlačítko:* ← Upravit údaje
 - **[B2.86]** *odstavec:* Výpočet běží u vás v prohlížeči. Nic se neodesílá, dokud sami nechcete.
 - **[B2.87]** *text:* Problémový nájemník
-- **[B2.88]** *odstavec:* Vedení případů problémových nájemníků od výzvy po předání klíčů. Právní úkony zajišťuje advokátka Zuzana Schneider Valentová.
+- **[B2.88]** *odstavec:* Vedení případů problémových nájemníků od výzvy po předání klíčů. Právní úkony zajišťuje spolupracující advokátka.
 - **[B2.89]** *text:* Kontakt
 - **[B2.90]** *odrážka:* +420 603 834 921
 - **[B2.91]** *odrážka:* info@ptf.cz
